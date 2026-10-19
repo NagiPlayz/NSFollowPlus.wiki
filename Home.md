@@ -27,7 +27,7 @@ NSFollowPlus is a Minecraft plugin that adds a player-following system to your s
 
 - GitHub Repository: https://github.com/NagiPlayz/NSFollowPlus
 - Report a Bug: https://github.com/NagiPlayz/NSFollowPlus/issues
-- Discord: https://github.com/NagiPlayz/NSFollowPlus/wiki
+- Discord: https://discord.gg/wVFK9VxsXA
 
 ## Developer
 
